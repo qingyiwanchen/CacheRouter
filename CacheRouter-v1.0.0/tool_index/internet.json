@@ -1,0 +1,21 @@
+{
+  "package": {
+    "name": "internet",
+    "description": "Internet-based skill library"
+  },
+  "tools": {
+    "internet__baidu-web-search__web_search": {
+      "description": "[internet/baidu-web-search] Baidu Qianfan AI Search",
+      "params": {
+        "query": "Search keyword",
+        "max-results": "Type: integer",
+        "timeout": "Type: integer"
+      },
+      "skill_md_description": "",
+      "module_docstring": "web_search skill based on Baidu Qianfan AI Search\n- Imports baidu_QIANFAN_API_KEY from apikey.py in the root directory\n- 100 free calls per day; 0.036 yuan per call beyond that\n- Supports intelligent summary + original search result traceability\n- Does not modify sys.stdout, ensuring normal MCP communication\n- Returns 10 results by default, maximizing the information per call",
+      "functions": {
+        "search_baidu": "Call the Baidu Qianfan AI Search API.\nReturn structure: {\"summary\": \"...\", \"results\": [...]}"
+      }
+    }
+  }
+}

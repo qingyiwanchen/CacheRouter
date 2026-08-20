@@ -1,0 +1,49 @@
+{
+  "package": {
+    "name": "base",
+    "description": "Base general-purpose skill library"
+  },
+  "tools": {
+    "base__experiment-metrics__compute_experiment_report": {
+      "description": "[base/experiment-metrics] Full post-experiment analysis from JSONL event log or batch_results JSON.",
+      "params": {
+        "log": "Path to the experiment log file (.jsonl or .json)",
+        "format": "Log format: auto-detect (default), jsonl, or batch (default: auto) (allowed values: auto, jsonl, batch)",
+        "pretty": "[Flag] Pretty-print the output JSON (default: True) (default: True)",
+        "no-pretty": "[Flag] Compact JSON output (default: True)"
+      },
+      "skill_md_description": "Passive experiment metrics recording and analysis tool.\nRecords key decision events (first-round verdict, deep-think triggers, router calls, tool success, fallback, cache hits) to a local JSONL log file.\nProvides two MCP tools:\n- query_current_stats: Live summary from in-memory counters (no I/O).\n- compute_experiment_report: Full post-experiment analysis from the log file.\nThe core tracker module (_tracker_core.py) is NOT an MCP tool itself; it is a shared module that the main agent harness imports to record events.",
+      "module_docstring": "MCP tool: compute_experiment_report — full post-experiment analysis.\n\nSupports TWO input formats:\n  1. JSONL (default): raw event log, one JSON event per line\n  2. Batch JSON: structured batch_results JSON with experiments/results/metrics_delta\n\nUsage:\n  python scripts/compute_experiment_report.py --log <path_to_log> [--format auto]",
+      "functions": {
+        "_analyze_batch_json": "Parse a batch_results JSON file and compute all evaluable metrics.",
+        "_analyze_jsonl": "Parse a JSONL log file and compute all evaluation metrics.",
+        "_build_report": "Assemble the final report dict from pre-computed values.",
+        "_correlate_cache_tokens": "Compute token-weighted cache metrics by correlating cache_check events with\ntoken_usage events.\n\nTwo sources are supported:\n  1. New-style tracker: cache_check events carry a `cached_prompt_tokens` field\n     (already correlated at record time) — used directly.\n  2. Fallback: temporal correlation — each cache_check is matched with the\n     nearest unconsumed token_usage event within +/-100 ms (token_usage is emitted\n     a few ms before its cache_check).\n\nReturns (hit_prompt_tokens, miss_prompt_tokens, pairs).",
+        "_detect_format": "Auto-detect log format: 'jsonl' or 'batch'.",
+        "_flatten_results": "Yield all individual result items from an experiment, flattening grouped results.",
+        "_optional_pct": "Optional percentage: returns None when denominator is 0.",
+        "_pct": "Safe percentage to 4 decimal places."
+      }
+    },
+    "base__experiment-metrics__query_current_stats": {
+      "description": "[base/experiment-metrics] Query the current accumulated experiment statistics from in-memory counters (no I/O).",
+      "params": {
+        "format": "Output format: json (default) or table (default: json) (allowed values: json, table)"
+      },
+      "skill_md_description": "Passive experiment metrics recording and analysis tool.\nRecords key decision events (first-round verdict, deep-think triggers, router calls, tool success, fallback, cache hits) to a local JSONL log file.\nProvides two MCP tools:\n- query_current_stats: Live summary from in-memory counters (no I/O).\n- compute_experiment_report: Full post-experiment analysis from the log file.\nThe core tracker module (_tracker_core.py) is NOT an MCP tool itself; it is a shared module that the main agent harness imports to record events.",
+      "module_docstring": "MCP tool: query_live_statistics — read live experiment counters (no I/O).\nThe model is NOT expected to call this during normal conversation.\nUse it during experimental evaluation to check current progress."
+    },
+    "base__rag-search-test1__rag_query": {
+      "description": "[base/rag-search-test1] Local RAG retrieval (keyword matching)",
+      "params": {
+        "project": "Project folder name(s), comma-separated for multi-project search (e.g. rag_project1,rag_project2)",
+        "query": "User query content"
+      },
+      "skill_md_description": "Retrieve original sentences by keyword matching within a specified project under the local Rag_projects/ directory. You must provide the project folder name (e.g. rag_project1) and the search keyword. Use this when the user asks to find original text containing a certain word from local documents (e.g. BUPT university introduction, the School of Mathematical Sciences at BUPT).",
+      "module_docstring": "Local RAG retrieval script (keyword matching)\nSplits the contents of .txt files under a specified project by sentence and matches them against the user query, returning at most 10 related original lines.\nSupports searching multiple projects by separating their names with commas.",
+      "functions": {
+        "load_and_search": "Main retrieval function: returns matched sentences.\nSupports multiple projects separated by commas (e.g. \"rag_project1,rag_project2\")."
+      }
+    }
+  }
+}

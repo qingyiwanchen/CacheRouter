@@ -1,0 +1,92 @@
+
+============================================================
+📁 Code structure tree
+============================================================
+├── CacheRouter experimental examples.pdf
+├── LICENSE
+├── LLM_functions.py
+├── README.md
+├── Rag_projects
+│   │   ├── rag_project1
+│   │   │   └── data
+│   │       └── BUPT.txt
+│   │   └── rag_project2
+│       └── data
+│           └── The School of Mathematical Sciences.txt
+├── apikey.py
+├── coding_test
+│   │   ├── Solve_HH.py
+│   │   ├── Solve_Lorentz.py
+│   │   ├── test1.py
+│   │   ├── test2.py
+│   │   └── test3.sh
+├── common_functions.py
+├── deep_running.py
+├── gateway_server.py
+├── mcp_deepseek_client.py
+├── read_sessions_db.py
+├── requirements_CacheRouter.txt
+├── show_web_ui.py
+├── skills
+│   │   ├── base
+│   │   │   ├── experiment-metrics
+│   │   │   │   ├── SKILL.md
+│   │   │   │   └── scripts
+│   │   │       ├── _tracker_core.py
+│   │   │       ├── compute_experiment_report.py
+│   │   │       └── query_current_stats.py
+│   │   │   ├── package.json
+│   │   │   └── rag-search-test1
+│   │       ├── SKILL.md
+│   │       └── scripts
+│   │           └── rag_query.py
+│   │   ├── computer-program
+│   │   │   ├── code-runner
+│   │   │   │   ├── SKILL.md
+│   │   │   │   └── scripts
+│   │   │       └── code_runner.py
+│   │   │   ├── file-operator
+│   │   │   │   ├── SKILL.md
+│   │   │   │   └── scripts
+│   │   │       └── file_operator.py
+│   │   │   ├── package.json
+│   │   │   ├── python-executor
+│   │   │   │   ├── SKILL.md
+│   │   │   │   └── scripts
+│   │   │       └── executor.py
+│   │   │   └── skill-builder
+│   │       ├── SKILL.md
+│   │       └── scripts
+│   │           └── builder.py
+│   │   ├── energy-preserving-method
+│   │   │   ├── package.json
+│   │   │   └── run_Solve_Hamilton_system
+│   │       ├── SKILL.md
+│   │       └── scripts
+│   │           ├── run_Solve_HH.py
+│   │           └── run_Solve_Lorentz.py
+│   │   ├── geography
+│   │   │   ├── package.json
+│   │   │   └── weather_location
+│   │       ├── SKILL.md
+│   │       └── scripts
+│   │           └── weather_location.py
+│   │   ├── internet
+│   │   │   ├── baidu-web-search
+│   │   │   │   ├── SKILL.md
+│   │   │   │   └── scripts
+│   │   │       └── web_search.py
+│   │   │   └── package.json
+│   │   └── other
+│       └── package.json
+├── tool_index
+│   │   ├── base.json
+│   │   ├── computer-program.json
+│   │   ├── energy-preserving-method.json
+│   │   ├── geography.json
+│   │   ├── internet.json
+│   │   └── other.json
+└── tool_selectors
+    └── tool_selector_base.py
+============================================================
+

@@ -1,0 +1,38 @@
+{
+  "package": {
+    "name": "energy-preserving-method",
+    "description": "Energy preserving methods for solving Hamilton systems."
+  },
+  "tools": {
+    "energy-preserving-method__run_Solve_Hamilton_system__run_Solve_HH": {
+      "description": "[energy-preserving-method/run_Solve_Hamilton_system] Dedicated tool for executing the existing Hénon–Heiles-system solver coding_test/Solve_HH.py. Use this tool whenever the user asks to solve, simulate, calculate, or plot the Hénon–Heiles Hamiltonian system with AVF or RK4. Do not recreate or reimplement the algorithm in new code. When the user requests one method, call this tool exactly once with that method. Do not additionally run another method unless the user explicitly requests a comparison.",
+      "params": {
+        "method": "The single numerical method to execute. Use AVF when the user requests AVF and RK4 only when the user requests RK4. Do not add a comparison method unless explicitly asked. (default: AVF) (allowed values: AVF, RK4)",
+        "h": "Time-step size h. Use the value specified by the user; otherwise use the default 0.16. (default: 0.16)",
+        "T": "Terminal integration time T. Use the value specified by the user; otherwise use the default 800. (default: 800.0)"
+      },
+      "skill_md_description": "After the solver tool returns successfully, present the returned results\nclearly to the user. Include the system name, numerical method, time step,\nterminal time, number of steps, number of solution points, calculation time,\ngenerated output files, and energy error information when available.\nDo not omit returned solver statistics.\nCollection of dedicated existing Hamiltonian-system solver tools.\nEach script has its own tool-specific description and supported methods.\nSelect the script whose description matches the requested system, and\nexecute the bundled solver instead of creating a new implementation.",
+      "module_docstring": "Dedicated MCP tool for executing the existing Hénon–Heiles-system solver.\n\nUse this tool when the user asks to solve, simulate, calculate, or plot the\nHénon–Heiles or Henon Heiles system using AVF or RK4.\n\nThis tool executes the existing coding_test/Solve_HH.py implementation.\nDo not recreate the numerical algorithm in new code.\n\nWhen the user specifies one numerical method, execute only that method.\nDo not run another comparison method unless the user explicitly requests it.",
+      "functions": {
+        "plot_result": "Plot phase diagrams and energy error plots.\nphase : \n    tuple, Select two components for the phase diagram.eg:0-q1,1-q2,2-p1,3-p2\nvariable_names : \n    list, optional eg:[\"p\",\"q\"]",
+        "run_Solve_HH": "Execute the existing Hénon–Heiles-system solver.\n\nCalls solve_HH() and plot_result() from\ncoding_test/Solve_HH.py directly.\n\nSupported methods: AVF, RK4.\n\nParameters\n----------\nmethod : str\n    Numerical method, \"AVF\" or \"RK4\". Default \"AVF\".\nh : float\n    Time step size. Default 0.16.\nT : float\n    Terminal time. Default 800.\n ",
+        "solve_HH": "Solve the Hénon–Heiles system.\n\nParameters\n----------\nh : float\n    Time step.\nT : float\n    Terminal time.\nmethod : str\n    Numerical method: \"AVF\" or \"RK4\".\ny0 : array-like, optional\n    Initial value. The default is DEFAULT_Y0.\n\nExamples\n--------\nresult = solve_HH(0.16, 800.0, \"AVF\")\nresult = solve_HH(h=0.1, T=1000.0, method=\"RK4\")"
+      }
+    },
+    "energy-preserving-method__run_Solve_Hamilton_system__run_Solve_Lorentz": {
+      "description": "[energy-preserving-method/run_Solve_Hamilton_system] Dedicated tool for executing the existing Lorentz-system solver coding_test/Solve_Lorentz.py. Use this tool whenever the user asks to solve, simulate, calculate, or plot the Lorentz charged-particle system with BDLI, Boris, or RK4. Do not recreate or reimplement the algorithm in new code. When the user requests one method, call this tool exactly once with that method. Do not additionally run another method unless the user explicitly requests a comparison.",
+      "params": {
+        "method": "The single numerical method to execute. Use BDLI when the user requests BDLI, BORIS when the user requests RK4 only when the user requests RK4. Do not add a second method unless the user explicitly asks for a comparison. (default: BORIS) (allowed values: BDLI, BORIS, RK4)",
+        "h": "Time-step size h. Use the value specified by the user; otherwise use the default 0.3141592653589793. (default: 0.3141592653589793)",
+        "T": "Terminal integration time T. Use the value specified by the user; otherwise use the default 607.2698599389071. (default: 607.2698599389071)"
+      },
+      "skill_md_description": "After the solver tool returns successfully, present the returned results\nclearly to the user. Include the system name, numerical method, time step,\nterminal time, number of steps, number of solution points, calculation time,\ngenerated output files, and energy error information when available.\nDo not omit returned solver statistics.\nCollection of dedicated existing Hamiltonian-system solver tools.\nEach script has its own tool-specific description and supported methods.\nSelect the script whose description matches the requested system, and\nexecute the bundled solver instead of creating a new implementation.",
+      "module_docstring": "Dedicated MCP tool for executing the existing Lorentz-system solver.\n\nUse this tool when the user asks to solve, simulate, calculate, or plot the\nLorentz charged-particle system using BDLI, Boris, or RK4.\n中文：当用户说“调用 run_Solve_Lorentz 工具”或“使用 RK4、BDLI、Boris\n求解 Lorentz/洛伦兹带电粒子系统”时，必须调用本工具。\n\nThis tool executes the existing coding_test/Solve_Lorentz.py implementation.\nDo not recreate the numerical algorithm in new code.\n\nWhen the user specifies one numerical method, execute only that method.\nDo not ",
+      "functions": {
+        "plot_result": "Save the phase trajectory, energy and invariant-error figures.\n\nphase\n    Two component indices used by the phase trajectory.  The default\n    (0, 1) draws x-y.",
+        "run_Solve_Lorentz": "Execute the existing Lorentz solver by directly calling\nsolve_Lorentz() and plot_result() from coding_test/Solve_Lorentz.py.\n\nDo not recreate the numerical algorithm.\n\nParameters\n----------\nmethod : str, default \"BORIS\"\n    Numerical method: \"BDLI\", \"BORIS\", or \"RK4\".\nh : str, default \"0.3141592653589793\"\n    Time step (π/10).\nT : str, default \"607.2698599389071\"\n    Terminal time (1933·π/10).",
+        "solve_Lorentz": "Solve the Lorentz charged-particle system.\n----------\nh : float\n    Time step.\nT : float\n    Terminal time.\nmethod : str\n    Numerical method: \"BDLI\" or \"BORIS\".\ny0 : array-like, optional\n    Initial state [x, y, z, vx, vy, vz].\n\nExamples\n--------\nresult = solve_Lorentz(np.pi / 10, 1933 * np.pi / 10, \"BORIS\")\nresult = solve_Lorentz(h=0.1, T=100.0, method=\"BDLI\")"
+      }
+    }
+  }
+}

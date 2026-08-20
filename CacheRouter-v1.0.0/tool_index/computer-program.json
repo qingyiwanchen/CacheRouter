@@ -1,0 +1,77 @@
+{
+  "package": {
+    "name": "computer-program",
+    "description": "Skill library related to computer programs"
+  },
+  "tools": {
+    "computer-program__code-runner__code_runner": {
+      "description": "[computer-program/code-runner] Write and execute code at a specified path",
+      "params": {
+        "path": "Target file path (absolute or relative), e.g. ./temp/test.py or /tmp/script.sh",
+        "code": "Code content to write (if not provided, only the existing file is executed) (default: )",
+        "args": "Arguments to pass to the script (in string form, e.g. '--name hello --count 5') (default: )",
+        "timeout": "Execution timeout in seconds (default 30) (default: 30)",
+        "force": "[Flag] Overwrite an existing file (does not overwrite by default) (default: False)"
+      },
+      "skill_md_description": "Write code to a specified path and execute it, supporting Python (.py) and Shell scripts (.sh, .bash, .csh, .zsh). Returns stdout/stderr and exit code. A successful execution (returncode=0) means the code has finished running, but whether the task is complete depends on the user's original question -- if the user only asked to run the script, the task ends; if further processing is needed based on the result, continue with subsequent steps. Security restriction: writing is limited to ./skills/other/, ./temp/, ./generated/, /tmp/; execution is limited to whitelisted paths within the project.",
+      "module_docstring": "General-purpose code writer + executor (gateway-level, no sandbox restrictions)\nSupports:\n1. Writing code to a specified path (supports .py / .sh / .bash / .csh / .zsh)\n2. Executing scripts at a specified path\n3. Returning stdout/stderr / returncode\n4. Preventing path traversal, only allowing whitelisted directories\n5. Supporting --force to overwrite existing files\n6. Using shlex to safely split arguments\n7. Limiting the maximum code length (1MB)\n8. Returning a note field to hint the LLM about s",
+      "functions": {
+        "find_project_root": "Search upward from the current file's location until a directory containing gateway_server.py is found",
+        "is_path_allowed": "Check whether the target path is under a whitelisted directory"
+      }
+    },
+    "computer-program__file-operator__file_operator": {
+      "description": "[computer-program/file-operator] File operator - common file operations",
+      "params": {
+        "action": "Operation type (allowed values: list, read, write, append, count, search, copy, move, delete)",
+        "path": "File/directory path",
+        "source": "Source path (copy/move)",
+        "dest": "Destination path (copy/move)",
+        "content": "Content (write/append)",
+        "pattern": "Search pattern (search)",
+        "lines": "Number of lines to display (read, default 50) (default: 50)",
+        "max-items": "Maximum number of entries (list, default 50) (default: 50)",
+        "max-results": "Maximum number of results (search, default 20) (default: 20)",
+        "force": "[Flag] Force overwrite/delete (default: False)",
+        "recursive": "[Flag] Recursively delete a directory (default: False)",
+        "full": "[Flag] Show full content (read) (default: False)",
+        "newline": "[Flag] Append a newline after (append) (default: False)",
+        "show-hidden": "[Flag] Show hidden files (list) (default: False)",
+        "case-sensitive": "[Flag] Case-sensitive (search) (default: False)"
+      },
+      "skill_md_description": "File operator, supports the following operations (specified via --action):\n- list   : List directory contents\n- read   : Read file contents\n- write  : Write to a file (overwrite)\n- append : Append content\n- count  : Count lines/words\n- search : Search for text\n- copy   : Copy a file or directory\n- move   : Move a file or directory\n- delete : Delete a file or directory\n\nUsage examples:\n--action list --path ./temp\n--action delete --path ./temp/unused.txt --force\n--action read --path ./temp/file.txt\n\n⚠️ Key point: --action is a required parameter!\nSecurity restriction: limited to whitelisted paths (./skills/other/、./temp/, ./generated/, ./coding_test/, /tmp/)",
+      "module_docstring": "File operator - wraps common file operations (read, write, append, count, search, list, copy, move, delete)\nWhen called, the --action argument must be specified; available operations: list, read, write, append, count, search, copy, move, delete\nIf no argument is specified, it defaults to executing list on the current directory.\n\nUsage examples:\n  file-operator --action list --path ./temp\n  file-operator --action delete --path ./temp/unused.txt --force\n\nSecurity restriction: limited to whiteliste",
+      "functions": {
+        "find_project_root": "Search upward from the current file's location to find the project root directory"
+      }
+    },
+    "computer-program__python-executor__executor": {
+      "description": "[computer-program/python-executor] Enhanced Python code executor",
+      "params": {
+        "code": "Python code to execute",
+        "timeout": "Timeout in seconds (default 30, minimum 1) (default: 30)",
+        "input": "JSON-formatted input data, injected into the __input__ variable (default: {})"
+      },
+      "skill_md_description": "Sandboxed Python executor. For temporary calculations, network requests, temporary file operations (limited to /tmp and ./temp/). System commands, system directory access, eval/exec are forbidden. 30-second timeout. Presets common libraries (datetime, json, re, requests, etc.). Fallback call when no dedicated Skill exists; if frequently used, it can be persisted to the other package.",
+      "module_docstring": "Universal Python executor (final hardened version)\n- Pure AST static checks, does not pollute the runtime environment\n- Presets common modules (datetime, math, json, re, random, sys, collections, itertools, typing)\n- Forbids importing dangerous modules (os, subprocess, socket, shutil, pathlib, etc.; but does not forbid urllib/requests)\n- Forbids calling/referencing dangerous functions (eval, exec, compile, open, getattr, setattr, etc.)\n- For the sys module, only allows access to sys.argv; forbid",
+      "functions": {
+        "decode_output": "Decode subprocess output, compatible with Windows GBK and Linux UTF-8",
+        "validate_code_safety": "Statically analyze the code, returning (is_safe, error_message)"
+      }
+    },
+    "computer-program__skill-builder__builder": {
+      "description": "[computer-program/skill-builder] Skill factory - turns any Python function into a permanent Skill",
+      "params": {
+        "function-name": "New Skill name (also the folder name)",
+        "description": "Function description",
+        "code": "Python code containing a function definition",
+        "package": "Target skill package name (e.g. base/calculator; auto-created if it does not exist)"
+      },
+      "skill_md_description": "",
+      "module_docstring": "Skill factory - turns any Python function into a permanent Skill (compatible with the gateway's main entry)\nFix: the entry function is named main to ensure the gateway can recognize it",
+      "functions": {
+        "generate_script_code": "Generate an executable Python script whose entry function is named main"
+      }
+    }
+  }
+}

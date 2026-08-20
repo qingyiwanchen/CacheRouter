@@ -1,0 +1,30 @@
+{
+  "package": {
+    "name": "geography",
+    "description": "Skill library related to geography"
+  },
+  "tools": {
+    "geography__weather_location__weather_location": {
+      "description": "[geography/weather_location] weather-location skill: query location name or weather by latitude/longitude",
+      "params": {
+        "location": "Latitude/longitude: \"latitude,longitude\", e.g. \"39.9,116.4\"",
+        "name": "Location alias (optional), provided by the LLM based on context, used for CSV recording. If not provided, uses the reverse‑geocoded name. (default: )",
+        "datetime": "Datetime (optional): \"YYYY-MM-DD HH:MM:SS\" or \"YYYY-MM-DD\", input treated as Beijing Time, internally converted to UTC (default: )",
+        "output-dir": "CSV output directory (only effective when querying weather), default: Data/weather-location (default: Data/weather-location)"
+      },
+      "skill_md_description": "Query the location name or weather based on latitude and longitude. There are two modes: enter only the latitude and longitude to return the location name; enter the latitude and longitude plus time to return weather data (automatically perform reverse geocoding to obtain the location name, support alias records). Both UTC and Beijing time are saved in the CSV.",
+      "module_docstring": "weather-location skill - supports two modes:\n1. Latitude + longitude + time → returns weather data, automatically performs reverse geocoding to get location name and saves to CSV\n2. Latitude + longitude (without time) → returns the location name via reverse geocoding\nOnly accepts latitude/longitude input, does not support city names.",
+      "functions": {
+        "extract_hourly_data": "Extract hourly weather data for the target hour from the API response.",
+        "fetch_forecast": "Fetch forecast weather data (future).\ntarget_dt_utc: UTC time.",
+        "fetch_historical": "Fetch historical weather data (past).\ntarget_dt_utc: UTC time.",
+        "format_datetime_no_tz": "Format datetime as string without timezone: YYYY-MM-DD HH:MM:SS",
+        "get_with_retry": "GET request retry with exponential backoff + jitter.\nSpecifically designed for Open-Meteo third‑party APIs.",
+        "parse_datetime": "Parse datetime string, treat input as Beijing Time (BJT), return UTC datetime.\nFor example, user input \"2026-07-10 14:30:00\" is treated as BJT, internally converted to UTC \"2026-07-10 06:30:00\".",
+        "parse_location": "Parse latitude/longitude input.\nFormat: \"latitude,longitude\" (e.g., \"39.9,116.4\")\nReturns: {\"latitude\": float, \"longitude\": float, \"name\": str}",
+        "reverse_geocode": "Reverse geocode to get location name from latitude/longitude.\nReturns: location name (e.g., \"Beijing, China\"), or empty string on failure.",
+        "save_to_csv": "Append a record to the CSV file."
+      }
+    }
+  }
+}
