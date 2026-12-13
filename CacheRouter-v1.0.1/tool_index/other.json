@@ -1,0 +1,7 @@
+{
+  "package": {
+    "name": "other",
+    "description": "Skill library composed of other skills"
+  },
+  "tools": {}
+}

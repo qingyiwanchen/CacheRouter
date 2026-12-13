@@ -1,0 +1,385 @@
+{
+  "package": {
+    "name": "test2",
+    "description": "Synthetic scale-test skills for CacheRouter routing experiments (semantic families, similar members, decoys). Placeholder implementations."
+  },
+  "tools": {
+    "test2__bmi-calculator__bmi_calculator": {
+      "description": "[test2/bmi-calculator] Compute Body Mass Index from height and weight, with the weight category.",
+      "params": {
+        "height-cm": "Height in centimeters",
+        "weight-kg": "Weight in kilograms"
+      },
+      "skill_md_description": "Compute Body Mass Index from height and weight, with the weight category. Keywords: BMI 体质指数 身高 体重 健康指数.",
+      "module_docstring": "Compute Body Mass Index from height and weight, with the weight category. Keywords: BMI 体质指数 身高 体重 健康指数.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: bmi-calculator\ndescription: Compute Body Mass Index from height and weight, with the weight category. Keywords: BMI 体质指数 身高 体重 健康指数.\n---\n\n# bmi-calculator\n\n## Function\nCompute Body Mass Index from height and weight, with the weight category..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --height-cm | float | Yes | Height in centimeters |\n| --weight-kg | float | Yes | Weight in kilograms |\n\n## Usage Example\npython scripts/bmi_calculator.py --height-cm <value> --weight-kg <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"bmi-calculator\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__book-search__book_search": {
+      "description": "[test2/book-search] Search books by title, author or ISBN and return basic info.",
+      "params": {
+        "keyword": "Title, author or ISBN keyword"
+      },
+      "skill_md_description": "Search books by title, author or ISBN and return basic info. Keywords: 图书 书籍 书评 ISBN 小说.",
+      "module_docstring": "Search books by title, author or ISBN and return basic info. Keywords: 图书 书籍 书评 ISBN 小说.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: book-search\ndescription: Search books by title, author or ISBN and return basic info. Keywords: 图书 书籍 书评 ISBN 小说.\n---\n\n# book-search\n\n## Function\nSearch books by title, author or ISBN and return basic info..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --keyword | str | Yes | Title, author or ISBN keyword |\n\n## Usage Example\npython scripts/book_search.py --keyword <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"book-search\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__calorie-calculator__calorie_calculator": {
+      "description": "[test2/calorie-calculator] Estimate daily calorie needs from weight, height, age and activity level.",
+      "params": {
+        "weight-kg": "Weight in kilograms",
+        "age": "Age in years",
+        "activity": "Activity level: sedentary / light / moderate / active"
+      },
+      "skill_md_description": "Estimate daily calorie needs from weight, height, age and activity level. Keywords: 卡路里 热量 代谢 减脂 饮食.",
+      "module_docstring": "Estimate daily calorie needs from weight, height, age and activity level. Keywords: 卡路里 热量 代谢 减脂 饮食.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: calorie-calculator\ndescription: Estimate daily calorie needs from weight, height, age and activity level. Keywords: 卡路里 热量 代谢 减脂 饮食.\n---\n\n# calorie-calculator\n\n## Function\nEstimate daily calorie needs from weight, height, age and activity level..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --weight-kg | float | Yes | Weight in kilograms |\n| --age | int | No | Age in years |\n| --activity | str | No | Activity level: sedentary / light / moderate / active |\n\n## Usage Example\npython scripts/calorie_calculator.py --weight-kg <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"calorie-calculator\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__crypto-price__crypto_price": {
+      "description": "[test2/crypto-price] Query cryptocurrency prices and 24-hour change for coins like BTC and ETH.",
+      "params": {
+        "coin": "Coin symbol or name, e.g. BTC / ETH / DOGE"
+      },
+      "skill_md_description": "Query cryptocurrency prices and 24-hour change for coins like BTC and ETH. Keywords: 加密货币 比特币 以太坊 币价 行情.",
+      "module_docstring": "Query cryptocurrency prices and 24-hour change for coins like BTC and ETH. Keywords: 加密货币 比特币 以太坊 币价 行情.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: crypto-price\ndescription: Query cryptocurrency prices and 24-hour change for coins like BTC and ETH. Keywords: 加密货币 比特币 以太坊 币价 行情.\n---\n\n# crypto-price\n\n## Function\nQuery cryptocurrency prices and 24-hour change for coins like BTC and ETH..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --coin | str | Yes | Coin symbol or name, e.g. BTC / ETH / DOGE |\n\n## Usage Example\npython scripts/crypto_price.py --coin <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"crypto-price\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__csv-converter__csv_converter": {
+      "description": "[test2/csv-converter] Parse CSV text and convert it into a table or JSON records.",
+      "params": {
+        "input-text": "CSV text content",
+        "delimiter": "Delimiter character, default comma"
+      },
+      "skill_md_description": "Parse CSV text and convert it into a table or JSON records. Keywords: CSV 表格 转换 逗号分隔 数据.",
+      "module_docstring": "Parse CSV text and convert it into a table or JSON records. Keywords: CSV 表格 转换 逗号分隔 数据.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: csv-converter\ndescription: Parse CSV text and convert it into a table or JSON records. Keywords: CSV 表格 转换 逗号分隔 数据.\n---\n\n# csv-converter\n\n## Function\nParse CSV text and convert it into a table or JSON records..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --input-text | str | Yes | CSV text content |\n| --delimiter | str | No | Delimiter character, default comma |\n\n## Usage Example\npython scripts/csv_converter.py --input-text <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"csv-converter\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__currency-converter__currency_converter": {
+      "description": "[test2/currency-converter] Convert an amount from one currency to another at the latest exchange rates.",
+      "params": {
+        "amount": "Amount to convert",
+        "src": "Source currency code, e.g. USD",
+        "dst": "Target currency code, e.g. CNY"
+      },
+      "skill_md_description": "Convert an amount from one currency to another at the latest exchange rates. Keywords: 货币换算 兑换 汇率转换 金额.",
+      "module_docstring": "Convert an amount from one currency to another at the latest exchange rates. Keywords: 货币换算 兑换 汇率转换 金额.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: currency-converter\ndescription: Convert an amount from one currency to another at the latest exchange rates. Keywords: 货币换算 兑换 汇率转换 金额.\n---\n\n# currency-converter\n\n## Function\nConvert an amount from one currency to another at the latest exchange rates..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --amount | float | Yes | Amount to convert |\n| --src | str | No | Source currency code, e.g. USD |\n| --dst | str | No | Target currency code, e.g. CNY |\n\n## Usage Example\npython scripts/currency_converter.py --amount <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"currency-converter\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__dictionary-lookup__dictionary_lookup": {
+      "description": "[test2/dictionary-lookup] Look up word definitions, synonyms, antonyms and usage examples.",
+      "params": {
+        "word": "Word or phrase to look up"
+      },
+      "skill_md_description": "Look up word definitions, synonyms, antonyms and usage examples. Keywords: 词典 查词 释义 单词 同义词.",
+      "module_docstring": "Look up word definitions, synonyms, antonyms and usage examples. Keywords: 词典 查词 释义 单词 同义词.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: dictionary-lookup\ndescription: Look up word definitions, synonyms, antonyms and usage examples. Keywords: 词典 查词 释义 单词 同义词.\n---\n\n# dictionary-lookup\n\n## Function\nLook up word definitions, synonyms, antonyms and usage examples..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --word | str | Yes | Word or phrase to look up |\n\n## Usage Example\npython scripts/dictionary_lookup.py --word <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"dictionary-lookup\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__discount-calculator__discount_calculator": {
+      "description": "[test2/discount-calculator] Compute the final price after applying a percentage discount to an item.",
+      "params": {
+        "original-price": "Original price of the item",
+        "discount-percent": "Discount percentage, e.g. 20"
+      },
+      "skill_md_description": "Compute the final price after applying a percentage discount to an item. Keywords: 折扣 优惠 折后价 打折 促销.",
+      "module_docstring": "Compute the final price after applying a percentage discount to an item. Keywords: 折扣 优惠 折后价 打折 促销.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: discount-calculator\ndescription: Compute the final price after applying a percentage discount to an item. Keywords: 折扣 优惠 折后价 打折 促销.\n---\n\n# discount-calculator\n\n## Function\nCompute the final price after applying a percentage discount to an item..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --original-price | float | Yes | Original price of the item |\n| --discount-percent | float | No | Discount percentage, e.g. 20 |\n\n## Usage Example\npython scripts/discount_calculator.py --original-price <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"discount-calculator\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__distance-calculator__distance_calculator": {
+      "description": "[test2/distance-calculator] Compute the great-circle distance in kilometers between two coordinates.",
+      "params": {
+        "lat1": "Latitude of point 1",
+        "lon1": "Longitude of point 1",
+        "lat2": "Latitude of point 2",
+        "lon2": "Longitude of point 2"
+      },
+      "skill_md_description": "Compute the great-circle distance in kilometers between two coordinates. Keywords: 距离 经纬度 两地 公里 测距.",
+      "module_docstring": "Compute the great-circle distance in kilometers between two coordinates. Keywords: 距离 经纬度 两地 公里 测距.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: distance-calculator\ndescription: Compute the great-circle distance in kilometers between two coordinates. Keywords: 距离 经纬度 两地 公里 测距.\n---\n\n# distance-calculator\n\n## Function\nCompute the great-circle distance in kilometers between two coordinates..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --lat1 | float | Yes | Latitude of point 1 |\n| --lon1 | float | Yes | Longitude of point 1 |\n| --lat2 | float | Yes | Latitude of point 2 |\n| --lon2 | float | Yes | Longitude of point 2 |\n\n## Usage Example\npython scripts/distance_calculator.py --lat1 <value> --lon1 <value> --lat2 <value> --lon2 <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"distance-calculator\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__flight-status__flight_status": {
+      "description": "[test2/flight-status] Query the real-time status of a flight by flight number and date.",
+      "params": {
+        "flight-number": "Flight number, e.g. CA1831",
+        "date": "Flight date, e.g. 2026-09-06"
+      },
+      "skill_md_description": "Query the real-time status of a flight by flight number and date. Keywords: 航班 动态 延误 机场 起降.",
+      "module_docstring": "Query the real-time status of a flight by flight number and date. Keywords: 航班 动态 延误 机场 起降.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: flight-status\ndescription: Query the real-time status of a flight by flight number and date. Keywords: 航班 动态 延误 机场 起降.\n---\n\n# flight-status\n\n## Function\nQuery the real-time status of a flight by flight number and date..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --flight-number | str | Yes | Flight number, e.g. CA1831 |\n| --date | str | No | Flight date, e.g. 2026-09-06 |\n\n## Usage Example\npython scripts/flight_status.py --flight-number <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"flight-status\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__forex-rate__forex_rate": {
+      "description": "[test2/forex-rate] Query live foreign exchange rates between currency pairs such as USD/CNY.",
+      "params": {
+        "pair": "Currency pair, e.g. USD/CNY or EUR/USD"
+      },
+      "skill_md_description": "Query live foreign exchange rates between currency pairs such as USD/CNY. Keywords: 外汇 汇率 换汇 牌价 货币对.",
+      "module_docstring": "Query live foreign exchange rates between currency pairs such as USD/CNY. Keywords: 外汇 汇率 换汇 牌价 货币对.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: forex-rate\ndescription: Query live foreign exchange rates between currency pairs such as USD/CNY. Keywords: 外汇 汇率 换汇 牌价 货币对.\n---\n\n# forex-rate\n\n## Function\nQuery live foreign exchange rates between currency pairs such as USD/CNY..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --pair | str | Yes | Currency pair, e.g. USD/CNY or EUR/USD |\n\n## Usage Example\npython scripts/forex_rate.py --pair <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"forex-rate\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__hash-generator__hash_generator": {
+      "description": "[test2/hash-generator] Compute hash digests (MD5, SHA-1, SHA-256) of a text string.",
+      "params": {
+        "text": "Text to hash",
+        "algorithm": "Hash algorithm: md5 / sha1 / sha256"
+      },
+      "skill_md_description": "Compute hash digests (MD5, SHA-1, SHA-256) of a text string. Keywords: 哈希 MD5 SHA 校验 指纹.",
+      "module_docstring": "Compute hash digests (MD5, SHA-1, SHA-256) of a text string. Keywords: 哈希 MD5 SHA 校验 指纹.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: hash-generator\ndescription: Compute hash digests (MD5, SHA-1, SHA-256) of a text string. Keywords: 哈希 MD5 SHA 校验 指纹.\n---\n\n# hash-generator\n\n## Function\nCompute hash digests (MD5, SHA-1, SHA-256) of a text string..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --text | str | Yes | Text to hash |\n| --algorithm | str | No | Hash algorithm: md5 / sha1 / sha256 |\n\n## Usage Example\npython scripts/hash_generator.py --text <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"hash-generator\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__hotel-finder__hotel_finder": {
+      "description": "[test2/hotel-finder] Search hotels in a city with optional price and rating filters.",
+      "params": {
+        "city": "City to search, e.g. Hangzhou",
+        "max-price": "Maximum price per night"
+      },
+      "skill_md_description": "Search hotels in a city with optional price and rating filters. Keywords: 酒店 住宿 预订 房价 民宿.",
+      "module_docstring": "Search hotels in a city with optional price and rating filters. Keywords: 酒店 住宿 预订 房价 民宿.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: hotel-finder\ndescription: Search hotels in a city with optional price and rating filters. Keywords: 酒店 住宿 预订 房价 民宿.\n---\n\n# hotel-finder\n\n## Function\nSearch hotels in a city with optional price and rating filters..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --city | str | Yes | City to search, e.g. Hangzhou |\n| --max-price | float | No | Maximum price per night |\n\n## Usage Example\npython scripts/hotel_finder.py --city <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"hotel-finder\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__json-formatter__json_formatter": {
+      "description": "[test2/json-formatter] Pretty-print, validate and fix JSON text into readable indented form.",
+      "params": {
+        "input-json": "Raw JSON text",
+        "indent": "Indent width for pretty printing"
+      },
+      "skill_md_description": "Pretty-print, validate and fix JSON text into readable indented form. Keywords: JSON 格式化 校验 美化 数据.",
+      "module_docstring": "Pretty-print, validate and fix JSON text into readable indented form. Keywords: JSON 格式化 校验 美化 数据.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: json-formatter\ndescription: Pretty-print, validate and fix JSON text into readable indented form. Keywords: JSON 格式化 校验 美化 数据.\n---\n\n# json-formatter\n\n## Function\nPretty-print, validate and fix JSON text into readable indented form..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --input-json | str | Yes | Raw JSON text |\n| --indent | int | No | Indent width for pretty printing |\n\n## Usage Example\npython scripts/json_formatter.py --input-json <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"json-formatter\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__language-detector__language_detector": {
+      "description": "[test2/language-detector] Detect which language a given text is written in.",
+      "params": {
+        "text": "Text whose language should be detected"
+      },
+      "skill_md_description": "Detect which language a given text is written in. Keywords: 语言检测 语种识别 识别语言.",
+      "module_docstring": "Detect which language a given text is written in. Keywords: 语言检测 语种识别 识别语言.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: language-detector\ndescription: Detect which language a given text is written in. Keywords: 语言检测 语种识别 识别语言.\n---\n\n# language-detector\n\n## Function\nDetect which language a given text is written in..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --text | str | Yes | Text whose language should be detected |\n\n## Usage Example\npython scripts/language_detector.py --text <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"language-detector\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__loan-calculator__loan_calculator": {
+      "description": "[test2/loan-calculator] Calculate monthly payment and total interest for a personal or car loan.",
+      "params": {
+        "principal": "Loan principal amount",
+        "annual-rate": "Annual interest rate in percent",
+        "months": "Loan term in months"
+      },
+      "skill_md_description": "Calculate monthly payment and total interest for a personal or car loan. Keywords: 贷款 月供 利息 借贷 分期.",
+      "module_docstring": "Calculate monthly payment and total interest for a personal or car loan. Keywords: 贷款 月供 利息 借贷 分期.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: loan-calculator\ndescription: Calculate monthly payment and total interest for a personal or car loan. Keywords: 贷款 月供 利息 借贷 分期.\n---\n\n# loan-calculator\n\n## Function\nCalculate monthly payment and total interest for a personal or car loan..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --principal | float | Yes | Loan principal amount |\n| --annual-rate | float | No | Annual interest rate in percent |\n| --months | int | No | Loan term in months |\n\n## Usage Example\npython scripts/loan_calculator.py --principal <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"loan-calculator\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__mortgage-calculator__mortgage_calculator": {
+      "description": "[test2/mortgage-calculator] Compute monthly mortgage payments for a home loan given rate and term.",
+      "params": {
+        "principal": "Loan principal (home price minus down payment)",
+        "annual-rate": "Annual mortgage rate in percent",
+        "years": "Loan term in years"
+      },
+      "skill_md_description": "Compute monthly mortgage payments for a home loan given rate and term. Keywords: 房贷 按揭 月供 房价 利率.",
+      "module_docstring": "Compute monthly mortgage payments for a home loan given rate and term. Keywords: 房贷 按揭 月供 房价 利率.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: mortgage-calculator\ndescription: Compute monthly mortgage payments for a home loan given rate and term. Keywords: 房贷 按揭 月供 房价 利率.\n---\n\n# mortgage-calculator\n\n## Function\nCompute monthly mortgage payments for a home loan given rate and term..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --principal | float | Yes | Loan principal (home price minus down payment) |\n| --annual-rate | float | No | Annual mortgage rate in percent |\n| --years | int | No | Loan term in years |\n\n## Usage Example\npython scripts/mortgage_calculator.py --principal <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"mortgage-calculator\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__movie-info__movie_info": {
+      "description": "[test2/movie-info] Get movie details, ratings, cast and showtimes for a title.",
+      "params": {
+        "title": "Movie title"
+      },
+      "skill_md_description": "Get movie details, ratings, cast and showtimes for a title. Keywords: 电影 影评 评分 票房 上映.",
+      "module_docstring": "Get movie details, ratings, cast and showtimes for a title. Keywords: 电影 影评 评分 票房 上映.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: movie-info\ndescription: Get movie details, ratings, cast and showtimes for a title. Keywords: 电影 影评 评分 票房 上映.\n---\n\n# movie-info\n\n## Function\nGet movie details, ratings, cast and showtimes for a title..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --title | str | Yes | Movie title |\n\n## Usage Example\npython scripts/movie_info.py --title <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"movie-info\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__music-search__music_search": {
+      "description": "[test2/music-search] Search for songs, artists and albums by keyword.",
+      "params": {
+        "keyword": "Search keyword, e.g. song or artist name"
+      },
+      "skill_md_description": "Search for songs, artists and albums by keyword. Keywords: 音乐 歌曲 歌手 专辑 歌词.",
+      "module_docstring": "Search for songs, artists and albums by keyword. Keywords: 音乐 歌曲 歌手 专辑 歌词.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: music-search\ndescription: Search for songs, artists and albums by keyword. Keywords: 音乐 歌曲 歌手 专辑 歌词.\n---\n\n# music-search\n\n## Function\nSearch for songs, artists and albums by keyword..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --keyword | str | Yes | Search keyword, e.g. song or artist name |\n\n## Usage Example\npython scripts/music_search.py --keyword <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"music-search\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__password-generator__password_generator": {
+      "description": "[test2/password-generator] Generate a strong random password with configurable length and charset.",
+      "params": {
+        "length": "Password length",
+        "mode": "Charset mode: strong / letters / digits"
+      },
+      "skill_md_description": "Generate a strong random password with configurable length and charset. Keywords: 密码 生成 随机 安全 口令.",
+      "module_docstring": "Generate a strong random password with configurable length and charset. Keywords: 密码 生成 随机 安全 口令.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: password-generator\ndescription: Generate a strong random password with configurable length and charset. Keywords: 密码 生成 随机 安全 口令.\n---\n\n# password-generator\n\n## Function\nGenerate a strong random password with configurable length and charset..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --length | int | No | Password length |\n| --mode | str | No | Charset mode: strong / letters / digits |\n\n## Usage Example\npython scripts/password_generator.py \n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"password-generator\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__qr-code-generator__qr_code_generator": {
+      "description": "[test2/qr-code-generator] Generate a QR code image file for arbitrary text or URL content.",
+      "params": {
+        "content": "Content to encode into the QR code",
+        "size": "Image size in pixels"
+      },
+      "skill_md_description": "Generate a QR code image file for arbitrary text or URL content. Keywords: 二维码 生成 扫码 链接.",
+      "module_docstring": "Generate a QR code image file for arbitrary text or URL content. Keywords: 二维码 生成 扫码 链接.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: qr-code-generator\ndescription: Generate a QR code image file for arbitrary text or URL content. Keywords: 二维码 生成 扫码 链接.\n---\n\n# qr-code-generator\n\n## Function\nGenerate a QR code image file for arbitrary text or URL content..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --content | str | Yes | Content to encode into the QR code |\n| --size | int | No | Image size in pixels |\n\n## Usage Example\npython scripts/qr_code_generator.py --content <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"qr-code-generator\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__recipe-finder__recipe_finder": {
+      "description": "[test2/recipe-finder] Find cooking recipes by ingredients or dish name, with steps.",
+      "params": {
+        "ingredients": "Comma-separated ingredients you have",
+        "cuisine": "Preferred cuisine, e.g. sichuan / italian"
+      },
+      "skill_md_description": "Find cooking recipes by ingredients or dish name, with steps. Keywords: 菜谱 食谱 做饭 料理 食材.",
+      "module_docstring": "Find cooking recipes by ingredients or dish name, with steps. Keywords: 菜谱 食谱 做饭 料理 食材.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: recipe-finder\ndescription: Find cooking recipes by ingredients or dish name, with steps. Keywords: 菜谱 食谱 做饭 料理 食材.\n---\n\n# recipe-finder\n\n## Function\nFind cooking recipes by ingredients or dish name, with steps..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --ingredients | str | Yes | Comma-separated ingredients you have |\n| --cuisine | str | No | Preferred cuisine, e.g. sichuan / italian |\n\n## Usage Example\npython scripts/recipe_finder.py --ingredients <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"recipe-finder\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__regex-tester__regex_tester": {
+      "description": "[test2/regex-tester] Test a regular expression against sample text and report matches and groups.",
+      "params": {
+        "pattern": "Regular expression pattern",
+        "test-string": "Sample text to test against"
+      },
+      "skill_md_description": "Test a regular expression against sample text and report matches and groups. Keywords: 正则 匹配 测试 表达式 regex.",
+      "module_docstring": "Test a regular expression against sample text and report matches and groups. Keywords: 正则 匹配 测试 表达式 regex.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: regex-tester\ndescription: Test a regular expression against sample text and report matches and groups. Keywords: 正则 匹配 测试 表达式 regex.\n---\n\n# regex-tester\n\n## Function\nTest a regular expression against sample text and report matches and groups..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --pattern | str | Yes | Regular expression pattern |\n| --test-string | str | Yes | Sample text to test against |\n\n## Usage Example\npython scripts/regex_tester.py --pattern <value> --test-string <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"regex-tester\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__sentiment-analyzer__sentiment_analyzer": {
+      "description": "[test2/sentiment-analyzer] Analyze the sentiment polarity (positive / neutral / negative) of a text.",
+      "params": {
+        "text": "Text to analyze"
+      },
+      "skill_md_description": "Analyze the sentiment polarity (positive / neutral / negative) of a text. Keywords: 情感分析 情绪 正负面 评价 舆情.",
+      "module_docstring": "Analyze the sentiment polarity (positive / neutral / negative) of a text. Keywords: 情感分析 情绪 正负面 评价 舆情.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: sentiment-analyzer\ndescription: Analyze the sentiment polarity (positive / neutral / negative) of a text. Keywords: 情感分析 情绪 正负面 评价 舆情.\n---\n\n# sentiment-analyzer\n\n## Function\nAnalyze the sentiment polarity (positive / neutral / negative) of a text..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --text | str | Yes | Text to analyze |\n\n## Usage Example\npython scripts/sentiment_analyzer.py --text <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"sentiment-analyzer\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__sleep-tracker__sleep_tracker": {
+      "description": "[test2/sleep-tracker] Analyze a sleep schedule and suggest a healthier bedtime routine.",
+      "params": {
+        "bedtime": "Usual bedtime, e.g. 23:30",
+        "wake-time": "Usual wake time, e.g. 07:00"
+      },
+      "skill_md_description": "Analyze a sleep schedule and suggest a healthier bedtime routine. Keywords: 睡眠 作息 健康 起床 入睡.",
+      "module_docstring": "Analyze a sleep schedule and suggest a healthier bedtime routine. Keywords: 睡眠 作息 健康 起床 入睡.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: sleep-tracker\ndescription: Analyze a sleep schedule and suggest a healthier bedtime routine. Keywords: 睡眠 作息 健康 起床 入睡.\n---\n\n# sleep-tracker\n\n## Function\nAnalyze a sleep schedule and suggest a healthier bedtime routine..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --bedtime | str | Yes | Usual bedtime, e.g. 23:30 |\n| --wake-time | str | Yes | Usual wake time, e.g. 07:00 |\n\n## Usage Example\npython scripts/sleep_tracker.py --bedtime <value> --wake-time <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"sleep-tracker\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__spellchecker__spellchecker": {
+      "description": "[test2/spellchecker] Check spelling and grammar, suggesting corrections for typos.",
+      "params": {
+        "text": "Text to check"
+      },
+      "skill_md_description": "Check spelling and grammar, suggesting corrections for typos. Keywords: 拼写检查 纠错 错别字 语法.",
+      "module_docstring": "Check spelling and grammar, suggesting corrections for typos. Keywords: 拼写检查 纠错 错别字 语法.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: spellchecker\ndescription: Check spelling and grammar, suggesting corrections for typos. Keywords: 拼写检查 纠错 错别字 语法.\n---\n\n# spellchecker\n\n## Function\nCheck spelling and grammar, suggesting corrections for typos..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --text | str | Yes | Text to check |\n\n## Usage Example\npython scripts/spellchecker.py --text <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"spellchecker\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__stock-quote__stock_quote": {
+      "description": "[test2/stock-quote] Query real-time stock quotes for listed companies: current price, daily change, volume and turnover.",
+      "params": {
+        "symbol": "Stock ticker symbol, e.g. AAPL or 600519",
+        "market": "Market or venue, e.g. US / CN / HK"
+      },
+      "skill_md_description": "Query real-time stock quotes for listed companies: current price, daily change, volume and turnover. Keywords: 股票 股价 行情 报价 大盘 证券 实时价格.",
+      "module_docstring": "Query real-time stock quotes for listed companies: current price, daily change, volume and turnover. Keywords: 股票 股价 行情 报价 大盘 证券 实时价格.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: stock-quote\ndescription: Query real-time stock quotes for listed companies: current price, daily change, volume and turnover. Keywords: 股票 股价 行情 报价 大盘 证券 实时价格.\n---\n\n# stock-quote\n\n## Function\nQuery real-time stock quotes for listed companies: current price, daily change, volume and turnover..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --symbol | str | Yes | Stock ticker symbol, e.g. AAPL or 600519 |\n| --market | str | No | Market or venue, e.g. US / CN / HK |\n\n## Usage Example\npython scripts/stock_quote.py --symbol <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"stock-quote\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__tax-calculator__tax_calculator": {
+      "description": "[test2/tax-calculator] Estimate personal income tax for a given annual income and region.",
+      "params": {
+        "income": "Annual income before tax",
+        "region": "Region / tax rules, e.g. CN-US"
+      },
+      "skill_md_description": "Estimate personal income tax for a given annual income and region. Keywords: 个税 所得税 税务 报税 年收入.",
+      "module_docstring": "Estimate personal income tax for a given annual income and region. Keywords: 个税 所得税 税务 报税 年收入.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: tax-calculator\ndescription: Estimate personal income tax for a given annual income and region. Keywords: 个税 所得税 税务 报税 年收入.\n---\n\n# tax-calculator\n\n## Function\nEstimate personal income tax for a given annual income and region..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --income | float | Yes | Annual income before tax |\n| --region | str | No | Region / tax rules, e.g. CN-US |\n\n## Usage Example\npython scripts/tax_calculator.py --income <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"tax-calculator\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__text-summarizer__text_summarizer": {
+      "description": "[test2/text-summarizer] Summarize a long passage into concise key points.",
+      "params": {
+        "text": "Long text to summarize",
+        "max-words": "Target summary length in words"
+      },
+      "skill_md_description": "Summarize a long passage into concise key points. Keywords: 摘要 总结 概括 提炼 要点.",
+      "module_docstring": "Summarize a long passage into concise key points. Keywords: 摘要 总结 概括 提炼 要点.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: text-summarizer\ndescription: Summarize a long passage into concise key points. Keywords: 摘要 总结 概括 提炼 要点.\n---\n\n# text-summarizer\n\n## Function\nSummarize a long passage into concise key points..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --text | str | Yes | Long text to summarize |\n| --max-words | int | No | Target summary length in words |\n\n## Usage Example\npython scripts/text_summarizer.py --text <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"text-summarizer\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__timezone-converter__timezone_converter": {
+      "description": "[test2/timezone-converter] Convert a local time between two cities or time zones.",
+      "params": {
+        "src-city": "Source city or time zone, e.g. Beijing",
+        "dst-city": "Destination city or time zone, e.g. New_York",
+        "time": "Local time in the source, e.g. 2026-09-06 09:00"
+      },
+      "skill_md_description": "Convert a local time between two cities or time zones. Keywords: 时区 时间换算 世界时钟 两地时间.",
+      "module_docstring": "Convert a local time between two cities or time zones. Keywords: 时区 时间换算 世界时钟 两地时间.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: timezone-converter\ndescription: Convert a local time between two cities or time zones. Keywords: 时区 时间换算 世界时钟 两地时间.\n---\n\n# timezone-converter\n\n## Function\nConvert a local time between two cities or time zones..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --src-city | str | Yes | Source city or time zone, e.g. Beijing |\n| --dst-city | str | Yes | Destination city or time zone, e.g. New_York |\n| --time | str | No | Local time in the source, e.g. 2026-09-06 09:00 |\n\n## Usage Example\npython scripts/timezone_converter.py --src-city <value> --dst-city <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"timezone-converter\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__tip-calculator__tip_calculator": {
+      "description": "[test2/tip-calculator] Calculate tip amount and per-person split for a restaurant bill.",
+      "params": {
+        "bill": "Total bill amount",
+        "tip-percent": "Tip percentage, e.g. 15",
+        "persons": "Number of people to split between"
+      },
+      "skill_md_description": "Calculate tip amount and per-person split for a restaurant bill. Keywords: 小费 账单 分摊 餐厅 结账.",
+      "module_docstring": "Calculate tip amount and per-person split for a restaurant bill. Keywords: 小费 账单 分摊 餐厅 结账.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: tip-calculator\ndescription: Calculate tip amount and per-person split for a restaurant bill. Keywords: 小费 账单 分摊 餐厅 结账.\n---\n\n# tip-calculator\n\n## Function\nCalculate tip amount and per-person split for a restaurant bill..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --bill | float | Yes | Total bill amount |\n| --tip-percent | float | No | Tip percentage, e.g. 15 |\n| --persons | int | No | Number of people to split between |\n\n## Usage Example\npython scripts/tip_calculator.py --bill <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"tip-calculator\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__train-schedule__train_schedule": {
+      "description": "[test2/train-schedule] Query train and high-speed rail schedules between two stations.",
+      "params": {
+        "from-station": "Departure station, e.g. Beijing South",
+        "to-station": "Arrival station, e.g. Shanghai Hongqiao"
+      },
+      "skill_md_description": "Query train and high-speed rail schedules between two stations. Keywords: 火车 高铁 车次 时刻表 车站.",
+      "module_docstring": "Query train and high-speed rail schedules between two stations. Keywords: 火车 高铁 车次 时刻表 车站.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: train-schedule\ndescription: Query train and high-speed rail schedules between two stations. Keywords: 火车 高铁 车次 时刻表 车站.\n---\n\n# train-schedule\n\n## Function\nQuery train and high-speed rail schedules between two stations..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --from-station | str | Yes | Departure station, e.g. Beijing South |\n| --to-station | str | Yes | Arrival station, e.g. Shanghai Hongqiao |\n\n## Usage Example\npython scripts/train_schedule.py --from-station <value> --to-station <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"train-schedule\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__translator__translator": {
+      "description": "[test2/translator] Translate text from one language to another, preserving meaning and tone.",
+      "params": {
+        "text": "Text to translate",
+        "target-lang": "Target language code, e.g. zh / en / ja"
+      },
+      "skill_md_description": "Translate text from one language to another, preserving meaning and tone. Keywords: 翻译 译 语言转换 中文 英文.",
+      "module_docstring": "Translate text from one language to another, preserving meaning and tone. Keywords: 翻译 译 语言转换 中文 英文.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: translator\ndescription: Translate text from one language to another, preserving meaning and tone. Keywords: 翻译 译 语言转换 中文 英文.\n---\n\n# translator\n\n## Function\nTranslate text from one language to another, preserving meaning and tone..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --text | str | Yes | Text to translate |\n| --target-lang | str | No | Target language code, e.g. zh / en / ja |\n\n## Usage Example\npython scripts/translator.py --text <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"translator\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__unit-converter__unit_converter": {
+      "description": "[test2/unit-converter] Convert a value between measurement units (length, weight, temperature).",
+      "params": {
+        "value": "Numeric value to convert",
+        "from-unit": "Source unit, e.g. km / lb / c",
+        "to-unit": "Target unit, e.g. mi / kg / f"
+      },
+      "skill_md_description": "Convert a value between measurement units (length, weight, temperature). Keywords: 单位换算 计量 长度 重量 温度.",
+      "module_docstring": "Convert a value between measurement units (length, weight, temperature). Keywords: 单位换算 计量 长度 重量 温度.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: unit-converter\ndescription: Convert a value between measurement units (length, weight, temperature). Keywords: 单位换算 计量 长度 重量 温度.\n---\n\n# unit-converter\n\n## Function\nConvert a value between measurement units (length, weight, temperature)..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --value | float | Yes | Numeric value to convert |\n| --from-unit | str | No | Source unit, e.g. km / lb / c |\n| --to-unit | str | No | Target unit, e.g. mi / kg / f |\n\n## Usage Example\npython scripts/unit_converter.py --value <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"unit-converter\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__uuid-generator__uuid_generator": {
+      "description": "[test2/uuid-generator] Generate one or more random UUID v4 identifiers.",
+      "params": {
+        "count": "How many UUIDs to generate"
+      },
+      "skill_md_description": "Generate one or more random UUID v4 identifiers. Keywords: UUID 唯一标识 生成 id.",
+      "module_docstring": "Generate one or more random UUID v4 identifiers. Keywords: UUID 唯一标识 生成 id.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: uuid-generator\ndescription: Generate one or more random UUID v4 identifiers. Keywords: UUID 唯一标识 生成 id.\n---\n\n# uuid-generator\n\n## Function\nGenerate one or more random UUID v4 identifiers..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --count | int | No | How many UUIDs to generate |\n\n## Usage Example\npython scripts/uuid_generator.py \n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"uuid-generator\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__workout-planner__workout_planner": {
+      "description": "[test2/workout-planner] Plan a workout session given fitness level and available minutes.",
+      "params": {
+        "fitness-level": "beginner / intermediate / advanced",
+        "minutes": "Available minutes for the session"
+      },
+      "skill_md_description": "Plan a workout session given fitness level and available minutes. Keywords: 健身 运动 训练计划 锻炼 力量.",
+      "module_docstring": "Plan a workout session given fitness level and available minutes. Keywords: 健身 运动 训练计划 锻炼 力量.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: workout-planner\ndescription: Plan a workout session given fitness level and available minutes. Keywords: 健身 运动 训练计划 锻炼 力量.\n---\n\n# workout-planner\n\n## Function\nPlan a workout session given fitness level and available minutes..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --fitness-level | str | Yes | beginner / intermediate / advanced |\n| --minutes | int | No | Available minutes for the session |\n\n## Usage Example\npython scripts/workout_planner.py --fitness-level <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"workout-planner\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__xml-to-json__xml_to_json": {
+      "description": "[test2/xml-to-json] Convert an XML document into a JSON structure.",
+      "params": {
+        "xml-text": "XML document text"
+      },
+      "skill_md_description": "Convert an XML document into a JSON structure. Keywords: XML 转换 JSON 文档 解析.",
+      "module_docstring": "Convert an XML document into a JSON structure. Keywords: XML 转换 JSON 文档 解析.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: xml-to-json\ndescription: Convert an XML document into a JSON structure. Keywords: XML 转换 JSON 文档 解析.\n---\n\n# xml-to-json\n\n## Function\nConvert an XML document into a JSON structure..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --xml-text | str | Yes | XML document text |\n\n## Usage Example\npython scripts/xml_to_json.py --xml-text <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"xml-to-json\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    },
+    "test2__yaml-converter__yaml_converter": {
+      "description": "[test2/yaml-converter] Convert YAML configuration text into JSON or flat key-value pairs.",
+      "params": {
+        "yaml-text": "YAML text content"
+      },
+      "skill_md_description": "Convert YAML configuration text into JSON or flat key-value pairs. Keywords: YAML 转换 配置 解析 键值.",
+      "module_docstring": "Convert YAML configuration text into JSON or flat key-value pairs. Keywords: YAML 转换 配置 解析 键值.\n[scale-test placeholder] deterministic simulated output; created by generate_scale_skills.py for CacheRouter routing-scale experiments. Import-safe, no network / file side effects.",
+      "skill_md_content": "---\nname: yaml-converter\ndescription: Convert YAML configuration text into JSON or flat key-value pairs. Keywords: YAML 转换 配置 解析 键值.\n---\n\n# yaml-converter\n\n## Function\nConvert YAML configuration text into JSON or flat key-value pairs..\n\n> Scale-test placeholder skill (CacheRouter routing-scale experiments). Returns a deterministic simulated result; never touches the network or filesystem.\n\n## Input Parameters\n| Parameter | Type | Required | Description |\n|-----------|------|----------|-------------|\n| --yaml-text | str | Yes | YAML text content |\n\n## Usage Example\npython scripts/yaml_converter.py --yaml-text <value>\n\n## Output Format\n```json\n{ \"status\": \"success\", \"result\": { \"skill\": \"yaml-converter\", \"note\": \"...\", \"echo\": {...} } }\n```\n\n## Notes\n- Placeholder for routing experiments; use real equivalents in production.\n- Do not call repeatedly: one call answers the request intent.\n"
+    }
+  }
+}
